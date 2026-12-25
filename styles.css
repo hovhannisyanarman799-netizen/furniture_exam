@@ -11,7 +11,8 @@
     box-sizing: border-box;
 }
 
-button, a {
+button,
+a {
     cursor: pointer;
     text-decoration: none;
 }
@@ -58,7 +59,8 @@ body {
     gap: 60px;
 }
 
-.nav a, .icons a {
+.nav a,
+.icons a {
     color: #000;
     font-weight: 500;
 }
@@ -468,15 +470,152 @@ body {
 }
 
 /* Place and size of each photo */
-.g1 { left: 0;     top: 0;     width: 5.4%;  height: 52.9%; }
-.g2 { left: 6.5%;  top: 9.7%;  width: 31.6%; height: 43.2%; }
-.g3 { left: 0;     top: 55.2%; width: 12.9%; height: 44.8%; }
-.g4 { left: 14%;   top: 55.2%; width: 24.1%; height: 33.7%; }
-.g5 { left: 39.3%; top: 21.7%; width: 20.6%; height: 54.4%; }
-.g6 { left: 60.9%; top: 13.8%; width: 20.2%; height: 48.3%; }
-.g7 { left: 82.4%; top: 2%;    width: 17.6%; height: 60%;   }
-.g8 { left: 60.9%; top: 64.3%; width: 12.4%; height: 33.5%; }
-.g9 { left: 74.5%; top: 64.3%; width: 18%;   height: 27.2%; }
+.g1 {
+    left: 0;
+    top: 0;
+    width: 5.4%;
+    height: 52.9%;
+}
+
+.g2 {
+    left: 6.5%;
+    top: 9.7%;
+    width: 31.6%;
+    height: 43.2%;
+}
+
+.g3 {
+    left: 0;
+    top: 55.2%;
+    width: 12.9%;
+    height: 44.8%;
+}
+
+.g4 {
+    left: 14%;
+    top: 55.2%;
+    width: 24.1%;
+    height: 33.7%;
+}
+
+.g5 {
+    left: 39.3%;
+    top: 21.7%;
+    width: 20.6%;
+    height: 54.4%;
+}
+
+.g6 {
+    left: 60.9%;
+    top: 13.8%;
+    width: 20.2%;
+    height: 48.3%;
+}
+
+.g7 {
+    left: 82.4%;
+    top: 2%;
+    width: 17.6%;
+    height: 60%;
+}
+
+.g8 {
+    left: 60.9%;
+    top: 64.3%;
+    width: 12.4%;
+    height: 33.5%;
+}
+
+.g9 {
+    left: 74.5%;
+    top: 64.3%;
+    width: 18%;
+    height: 27.2%;
+}
+
+
+/* ========== Footer ========== */
+
+.footer {
+    border-top: 1px solid #D9D9D9;
+    padding: 48px 50px 40px;
+}
+
+/* 4 columns */
+.footer-top {
+    display: grid;
+    grid-template-columns: 1.8fr 0.8fr 1.2fr 2fr;
+    gap: 24px;
+    max-width: 1240px;
+    margin: 0 auto;
+    padding-bottom: 48px;
+    border-bottom: 1px solid #D9D9D9;
+}
+
+.footer-brand h2 {
+    margin-bottom: 45px;
+    font-size: 24px;
+}
+
+.footer-brand p,
+.footer h3 {
+    color: #9F9F9F;
+}
+
+.footer h3 {
+    margin-bottom: 45px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+/* Links, one under another */
+.footer-col {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.footer-col a {
+    margin-bottom: 45px;
+    color: #000;
+    font-weight: 500;
+}
+
+.footer-col a:last-child {
+    margin-bottom: 0;
+}
+
+/* Newsletter input and button */
+.footer-news form {
+    display: flex;
+    gap: 12px;
+}
+
+.footer-news input,
+.footer-news button {
+    padding-bottom: 4px;
+    border: none;
+    border-bottom: 1px solid #000;
+    background: none;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.footer-news input {
+    flex: 1;
+    min-width: 0;
+    max-width: 200px;
+}
+
+.footer-news button {
+    font-weight: 600;
+}
+
+.footer-bottom {
+    max-width: 1240px;
+    margin: 36px auto 0;
+}
+
 
 /* Tablet */
 @media (max-width: 900px) {
@@ -509,7 +648,7 @@ body {
     .nav.open {
         display: flex;
     }
-    
+
     /* ---------- Our Products (tablet) ---------- */
     .product-list {
         grid-template-columns: repeat(2, 1fr);
@@ -526,6 +665,31 @@ body {
     .rooms-text {
         grid-column: 1 / -1;
         text-align: center;
+    }
+
+    /* ---------- Footer (tablet and phone) ---------- */
+    .footer {
+        padding: 40px 20px 30px;
+    }
+
+    .footer-top {
+        grid-template-columns: 1fr 1fr;
+        row-gap: 40px;
+    }
+
+    /* Brand and newsletter take a full row */
+    .footer-brand,
+    .footer-news {
+        grid-column: 1 / -1;
+    }
+
+    .footer-brand h2,
+    .footer h3 {
+        margin-bottom: 20px;
+    }
+
+    .footer-col a {
+        margin-bottom: 24px;
     }
 }
 
@@ -577,7 +741,7 @@ body {
         text-align: center;
     }
 
-        /* ---------- Browse The Range (phone) ---------- */
+    /* ---------- Browse The Range (phone) ---------- */
     .range {
         padding: 40px 16px;
     }
@@ -626,7 +790,7 @@ body {
         padding: 20px;
     }
 
-        /* ---------- Share Setup (phone) ---------- */
+    /* ---------- Share Setup (phone) ---------- */
     .share {
         padding: 40px 16px;
     }
