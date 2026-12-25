@@ -269,8 +269,8 @@ body {
 }
 
 /* Show on hover (and keyboard focus) */
-.product:hover .overlay,
-.product:focus-within .overlay {
+.product:hover .overlay
+{
     opacity: 1;
 }
 
