@@ -130,6 +130,48 @@ body {
     font-weight: 700;
 }
 
+/* ========== Browse The Range ========== */
+
+/* Section: outer spacing and text */
+.range {
+    padding: 55px 20px 70px;
+    text-align: center;
+    color: #333;
+}
+
+/* Title */
+.range h2 {
+    font-size: 32px;
+}
+
+/* Subtitle */
+.range p {
+    font-size: 20px;
+    color: #666;
+}
+
+/* Row of 3 cards */
+.range-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1183px;
+    margin: 62px auto 0;
+}
+
+/* Card image */
+.range-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Card name */
+.range-card h3 {
+    margin-top: 30px;
+    font-size: 24px;
+    font-weight: 600;
+}
+
 /* Tablet */
 @media (max-width: 900px) {
     .container {
@@ -209,5 +251,25 @@ body {
         margin-top: 25px;
         padding: 18px;
         text-align: center;
+    }
+
+        /* ---------- Browse The Range (phone) ---------- */
+    .range {
+        padding: 40px 16px;
+    }
+
+    .range h2 {
+        font-size: 26px;
+    }
+
+    .range p {
+        font-size: 15px;
+    }
+
+    /* One card per row */
+    .range-list {
+        grid-template-columns: 1fr;
+        max-width: 381px;
+        margin-top: 30px;
     }
 }
